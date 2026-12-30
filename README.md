@@ -1,5 +1,7 @@
 # SahiNahi — an Indian Rotten Tomatoes
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
 Sahi = fresh (positive), Nahi = rotten (negative). A web app aggregating reviews of
 Indian movies (Bollywood + Tamil, Telugu, Malayalam, Kannada, Bengali) and OTT-era
 titles, where each review is marked Sahi or Nahi and a title's score is the
