@@ -34,3 +34,5 @@ Jailer, Ponniyin Selvan: I, Gully Boy, Drishyam 2.
 ## Run locally
 
 Open `index.html` in any browser, or `python3 -m http.server` in this folder.
+
+**Docs:** [Development guide](docs/DEVELOPMENT.md)
